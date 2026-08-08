@@ -1,0 +1,6 @@
+{
+  "name": "Space Shooter: Galaxy Defender",
+  "description": "Action-packed arcade space shooter game with weapon upgrades, boss battles, touch controls, sound effects, and Play Store publishing guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
